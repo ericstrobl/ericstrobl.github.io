@@ -7,7 +7,7 @@ author_profile: true
 
 ## Prospective Graduate Students
 
-If you are interested in working with me as a graduate
+My lab is a dry, computational research lab focused on developing and applying advanced statistical machine learning algorithms to identify, evaluate, and prioritize potential medical interventions. If you are interested in working with me as a graduate
 student, please first apply to and be admitted to the
 [Biomedical Informatics Training Program](https://www.dbmi.pitt.edu/education/applications/)
 at the University of Pittsburgh.
