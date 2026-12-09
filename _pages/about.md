@@ -23,11 +23,11 @@ This line of work develops data-adaptive methods for constructing composite outc
 
 - Strobl, Eric V., Mark T. Miedel, D. Lansing Taylor, and Jaideep Behari. "[Accurate Prediction of Hepatic Disease Severity in MASLD Using a Learned Phenotype](https://doi.org/10.64898/2026.11.14.26368091)." medRxiv (2026). [Online Clinical Calculator](https://liftmasld.github.io/).
 
-  This study applies SCORE to metabolic dysfunction-associated steatotic liver disease (MASLD), a prevalent and heterogeneous metabolic disease. The method learns a clinically interpretable composite phenotype integrating multiple aspects of hepatic disease severity. Correlations between predicted and observed future severity reached 0.860 and 0.836 in two independent clinical cohorts, outperforming conventional prediction targets. The resulting model, LIFT-MASLD, is publicly accessible through an online clinical calculator.
+This study applies SCORE to metabolic dysfunction-associated steatotic liver disease (MASLD), a prevalent and heterogeneous metabolic disease. The method learns a clinically interpretable composite phenotype integrating multiple aspects of hepatic disease severity. Correlations between predicted and observed future severity reached 0.860 and 0.836 in two independent clinical cohorts, outperforming conventional prediction targets. The resulting model, LIFT-MASLD, is publicly accessible through an online clinical calculator.
 
 - Strobl, Eric V. "[Causal Outcome Learning with Noisy Proxies](https://arxiv.org/abs/2611.10955)." arXiv (2026). [Code](https://github.com/ericstrobl/SCOUT).
 
-  This work develops SCOUT, a causal machine learning method that simultaneously learns clinically interpretable, treatment-responsive outcomes and adjusts for confounding in high-dimensional observational data. SCOUT estimates average and personalized treatment effects using low-dimensional adjustment scores, providing a framework for identifying which patients are most likely to benefit from particular treatments.
+This work develops SCOUT, a causal machine learning method that simultaneously learns clinically interpretable, treatment-responsive outcomes and adjusts for confounding in high-dimensional observational data. SCOUT estimates average and personalized treatment effects using low-dimensional adjustment scores, providing a framework for identifying which patients are most likely to benefit from particular treatments.
 
 - Strobl, Eric V. (2026) [Task-aligned outcome learning in psychiatry: reducing endpoint dilution](https://doi.org/10.3389/fpsyt.2026.1832978). Front. Psychiatry 17:1832978. doi: 10.3389/fpsyt.2026.1832978.
 
