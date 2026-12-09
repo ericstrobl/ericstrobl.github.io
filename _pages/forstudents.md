@@ -12,13 +12,7 @@ student, please first apply to and be admitted to the
 [Biomedical Informatics Training Program](https://www.dbmi.pitt.edu/education/applications/)
 at the University of Pittsburgh.
 
-Please do not contact me by email regarding research
-opportunities or supervision before you have been
-admitted to the program. Graduate admissions are
-handled centrally through the program.
-
-Once admitted, you are welcome to contact me to
-discuss potential research opportunities.
+Because graduate admissions are handled centrally, I generally discuss potential research opportunities after students have been admitted.
 
 ## Who I Work Best With
 
@@ -38,7 +32,7 @@ Students in my group generally begin with computational biomedical discovery, wo
 
 Students who become interested in foundational methods development may subsequently pursue that direction. I generally prefer this progression because experience with biomedical research problems provides a useful foundation for deciding which new statistical or computational methods are worth developing. Students are not expected to pursue methods development, however, and can focus on computational biomedical discovery.
 
-## Who Might Be Happier Elsewhere
+## Research Scope and Priorities
 
 The following areas are generally not the focus of my research group:
 
@@ -50,7 +44,7 @@ The following areas are generally not the focus of my research group:
 
 - Large-scale software engineering, infrastructure development, or computational platform development as the main research objective.
 
-- Research focused on improving predictive performance or achieving benchmark results.
+- Research focused primarily on benchmark performance without a substantive scientific or clinical objective.
 
 - Research motivated by the popularity of a particular technology or research direction.
 
